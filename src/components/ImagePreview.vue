@@ -21,9 +21,9 @@ const shrink = () => {
 
 <style scoped>
 .enlargeDiv {
-  position: absolute;
+  position: fixed; /*固定在「視窗」上，不會跟著頁面捲動*/
   width: 100%;
-  height: 100vh;
+  height: 100%;
   background-color: rgba(0, 0, 0, 0.5);
   z-index: 10;
   display: flex;
